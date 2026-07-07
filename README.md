@@ -8,40 +8,6 @@ The project is being developed incrementally using enterprise software engineeri
 
 ## 🚧 Project Status
 
-**Currently under active development.**
-
-This repository will evolve through multiple engineering phases, including:
-
-* Railway Domain Modeling
-* Data Platform Engineering
-* Analytics Engineering (dbt)
-* Data Pipelines (Apache Airflow)
-* Data Quality Validation
-* FastAPI Services
-* Forecasting & AI-Assisted Insights
-* Business Intelligence Dashboards
-* Docker & Cloud Deployment
-
-## 🛠 Planned Technology Stack
-
-* PostgreSQL + PostGIS
-* SQL
-* Python
-* dbt
-* Apache Airflow
-* Great Expectations
-* FastAPI
-* Power BI
-* Docker
-* AWS
-* GitHub Actions
-* pytest
-* Ruff
-
 ## 📌 Vision
 
-Build a production-grade Railway Intelligence & Operations Platform that demonstrates enterprise-level engineering practices while solving real operational challenges through data.
-
----
-
-**This README is temporary and will be expanded as RailSaathi evolves.**
+We can see or faced or heard that Indian Railway is largest transportation Network and so their problems are in various aspects... so i took this as a 1challenge and am Building a production-grade Railway Intelligence & Operations Platform that demonstrates enterprise-level engineering practices while solving real operational challenges through data and this is not just included small region or any instead am considering whole country's railway networking data and analysing them, enginnering them and finding solving the business questions relating to it!
