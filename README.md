@@ -13,6 +13,6 @@ We can see or faced or heard that Indian Railway is largest transportation Netwo
 
 ## 🚧 Status of project
 
-as u know, the building of this project is gonna take time cuz even i wanna learn new things implement , faiul , learn and later progress on so it usually takes a lot time so u can expect it to be launched by August,2026since its a heavy scale project and repeated implementation, auditing, change of plans etc takes place over time so cant eventually push it to github always just for purpose of streak maintainence and delete them over time... once all are done ,ill upload them all by once... till then wait!
+as u know, the building of this project is gonna take time cuz even i wanna learn new things implement , fail , learn and later progress on so it usually takes a lot time so u can expect it to be launched by August,2026 since its a heavy scale project and repeated implementation, auditing, change of plans etc takes place over time so cant eventually push it to github always just for purpose of streak maintainence and delete them over time... once all are done ,ill upload them all by once... till then wait!
 
 Thank U :-)
